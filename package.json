@@ -1,0 +1,34 @@
+{
+  "name": "applied-ai",
+  "version": "1.0.0",
+  "description": "A project to learn applied AI for a MERN software developer",
+  "keywords": [
+    "applied-ai",
+    "sdk",
+    "llm"
+  ],
+  "homepage": "https://github.com/ZainBashir29/applied-ai-learning#readme",
+  "bugs": {
+    "url": "https://github.com/ZainBashir29/applied-ai-learning/issues"
+  },
+  "repository": {
+    "type": "git",
+    "url": "git+https://github.com/ZainBashir29/applied-ai-learning.git"
+  },
+  "license": "ISC",
+  "author": "Zain Bashir",
+  "type": "module",
+  "main": "index.js",
+  "scripts": {
+    "test": "echo \"Error: no test specified\" && exit 1"
+  },
+  "devDependencies": {
+    "@types/node": "^26.6.12",
+    "tsx": "^4.23.16",
+    "typescript": "^7.0.2"
+  },
+  "dependencies": {
+    "dotenv": "^18.0.10",
+    "groq-sdk": "^1.6.0"
+  }
+}
