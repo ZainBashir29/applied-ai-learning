@@ -1,0 +1,7 @@
+1. What is a token?
+
+    A token is a chunk of a sentence (one word, two words, in some cases, less than one word) that model uses to assign a numerical value which are called collectively called embeddings, which are searched in then vector databases, and hence predict the next token (word) unless the response is satisfied by the model.
+
+2. What is temperature and how it affect the response?
+
+    Temperature governs how creative or unorthodox can a model be in generating a response. Its default value is 0, which suggests present factual and to the point response. Other temperaturses, 1 or 2, can make it so that llm gets creative and give different yet factual-isk response.

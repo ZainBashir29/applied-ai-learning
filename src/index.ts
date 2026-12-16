@@ -16,6 +16,8 @@ const chatCompletion: Groq.Chat.Completions.ChatCompletion =
       },
     ],
     model: "openai/gpt-oss-20b",
+    temperature: 2,
   });
 
-console.log(chatCompletion.choices[0]?.message?.content);
+// console.log(chatCompletion.choices[0]?.message?.content);
+console.log(chatCompletion);
